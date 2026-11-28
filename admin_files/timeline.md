@@ -844,6 +844,23 @@
     - [x] Improved image fetching logic for package carousel -- each package has its own dedicated folder for images that will be shown first in the carousel, then automatically fetched images from events are added afterwards.
 
     - ### Time Spent: 4 hours 30 minutes
+
+- ## 22/11/2026
+- Events
+    - Improved mobile scrolling and event navigation
+    - Refined banner animations and positioning.
+- Meet the Band
+    - Biographies now automatically collapse when navigating away from a band member, keeping the carousel uncluttered.
+    - Improved the positioning of the view switch to prevent it being obscured by expanded biographies.
+    - Refined carousel behaviour and animations.
+- Homepage
+    - Changed the band carousel order so that the Irish band is displayed initially, followed by the English band.
+    - Improved content sizing and spacing across different screen sizes.
+- Navigation & General Improvements
+    - Refined the banner's minimised appearance and animations across the website.
+    - Improved mobile viewport handling and responsive layouts.
+    - Fixed background rendering for iOS WebKit devices.
+    - Made various smaller visual refinements to typography, spacing and layout.
     
 | Date | Time spent |
 |---|--:|
@@ -925,7 +942,8 @@
 | 30/10/2026 | 8 hours 30 minutes |
 | 31/10/2026 | 5 hours |
 | 07-08/11/2026 | 4 hours 30 minutes |
-| **Total** | **226 hours 25 minutes (226.42 hours)** |
+| 22/11/2026 | 6 hours |
+| **Total** | **232 hours 25 minutes (226.42 hours)** |
 
 
 ---
